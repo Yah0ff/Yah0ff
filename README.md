@@ -29,6 +29,7 @@ Soy Ingeniero en Mecatrónica y estudiante de Maestría en Electrónica en la Un
   ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
   ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)&nbsp;
   ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)&nbsp;
+  ![TIA Portal](https://img.shields.io/badge/TIA%20Portal-009999?style=for-the-badge&logo=siemens&logoColor=white)&nbsp;
 
 ### 🗃 &nbsp;Sistemas Embebidos y Procesamiento Digital
 
