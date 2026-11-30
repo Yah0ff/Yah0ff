@@ -18,38 +18,58 @@ Soy Ingeniero en Mecatrónica y estudiante de Maestría en Electrónica en la Un
 
 <h2 align="left">Mis Habilidades</h2>
 
-### 🛠 &nbsp;Stack Tecnológico
+
+### 📐 &nbsp;Control, Modelado y Simulación
+
 <img alt="Control Systems GIF" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 
-  ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)&nbsp;
-  ![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)&nbsp;
-  ![PSIM](https://img.shields.io/badge/PSIM-FF6F00?style=for-the-badge&logo=power-sim&logoColor=white)&nbsp;
-  ![LTspice](https://img.shields.io/badge/LTspice-8B0000?style=for-the-badge&logo=analog-devices&logoColor=white)&nbsp;
-  ![FluidSim](https://img.shields.io/badge/FluidSim-0078D7?style=for-the-badge&logo=fluid-sim&logoColor=white)&nbsp;
-  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
-  ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)&nbsp;
-  ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)&nbsp;
-  ![TIA Portal](https://img.shields.io/badge/TIA%20Portal-009999?style=for-the-badge&logo=siemens&logoColor=white)&nbsp;
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)&nbsp;
+![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)&nbsp;
+![PSIM](https://img.shields.io/badge/PSIM-FF6F00?style=for-the-badge&logoColor=white)&nbsp;
+![LTspice](https://img.shields.io/badge/LTspice-8B0000?style=for-the-badge&logo=analogdevices&logoColor=white)&nbsp;
 
-### 🗃 &nbsp;Sistemas Embebidos y Procesamiento Digital
+### 🏭 &nbsp;Automatización y Control Industrial
 
-  ![TMS320F28379D](https://img.shields.io/badge/TMS320F28379D-00599C?style=for-the-badge&logo=texas-instruments&logoColor=white)&nbsp;
-  ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)&nbsp;
-  ![FPGA](https://img.shields.io/badge/FPGA-FF0000?style=for-the-badge&logo=xilinx&logoColor=white)&nbsp;
-  ![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)&nbsp;
-  ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberry-pi&logoColor=white)&nbsp;
-  ![dSPACE](https://img.shields.io/badge/dSPACE-00599C?style=for-the-badge&logoColor=white)&nbsp;
-  ![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)&nbsp;
-  ![Vivado](https://img.shields.io/badge/Vivado-FF0000?style=for-the-badge&logo=xilinx&logoColor=white)&nbsp;
-  ![Code Composer Studio](https://img.shields.io/badge/Code%20Composer%20Studio-00599C?style=for-the-badge&logo=texas-instruments&logoColor=white)&nbsp;
+![TIA Portal](https://img.shields.io/badge/TIA%20Portal-009999?style=for-the-badge&logo=siemens&logoColor=white)&nbsp;
+![FluidSim](https://img.shields.io/badge/FluidSim-0078D7?style=for-the-badge&logoColor=white)&nbsp;
+![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?style=for-the-badge&logo=labview&logoColor=black)&nbsp;
 
-### 🧰 &nbsp;Diseño, CAD y Documentación
+### ⚡ &nbsp;Sistemas Embebidos y Procesamiento Digital
 
-  ![Eagle](https://img.shields.io/badge/Eagle-FF0000?style=for-the-badge&logo=autodesk&logoColor=white)&nbsp;
-  ![SolidWorks](https://img.shields.io/badge/SolidWorks-FF0000?style=for-the-badge&logo=dassault-systemes&logoColor=white)&nbsp;
-  ![Fusion 360](https://img.shields.io/badge/Fusion%20360-FF0000?style=for-the-badge&logo=autodesk&logoColor=white)&nbsp;
-  ![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?style=for-the-badge&logo=labview&logoColor=black)&nbsp;
-  ![LaTeX](https://img.shields.io/badge/LaTeX-47A141?style=for-the-badge&logo=latex&logoColor=white)&nbsp;
+![TMS320F28379D](https://img.shields.io/badge/TMS320F28379D-CC0000?style=for-the-badge&logo=texasinstruments&logoColor=white)&nbsp;
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)&nbsp;
+![FPGA](https://img.shields.io/badge/FPGA-E01F27?style=for-the-badge&logo=amd&logoColor=white)&nbsp;
+![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)&nbsp;
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)&nbsp;
+![dSPACE](https://img.shields.io/badge/dSPACE-00599C?style=for-the-badge&logoColor=white)&nbsp;
+
+### 💻 &nbsp;Programación y Desarrollo de Software
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=FFDD54)&nbsp;
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)&nbsp;
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)&nbsp;
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)&nbsp;
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)&nbsp;
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)&nbsp;
+
+### 🔌 &nbsp;Entornos de Desarrollo Embebido
+
+![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)&nbsp;
+![Vivado](https://img.shields.io/badge/Vivado-E01F27?style=for-the-badge&logo=amd&logoColor=white)&nbsp;
+![Code Composer Studio](https://img.shields.io/badge/Code%20Composer%20Studio-CC0000?style=for-the-badge&logo=texasinstruments&logoColor=white)&nbsp;
+
+### ⚙️ &nbsp;Diseño Electrónico, Mecánico y Manufactura
+
+![EAGLE](https://img.shields.io/badge/EAGLE-E01F27?style=for-the-badge&logo=autodesk&logoColor=white)&nbsp;
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)&nbsp;
+![SolidWorks](https://img.shields.io/badge/SolidWorks-DA291C?style=for-the-badge&logo=dassaultsystemes&logoColor=white)&nbsp;
+![Fusion 360](https://img.shields.io/badge/Fusion%20360-FF6B00?style=for-the-badge&logo=autodesk&logoColor=white)&nbsp;
+
+### 📚 &nbsp;Documentación Técnica y Científica
+
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)&nbsp;
+![TeXstudio](https://img.shields.io/badge/TeXstudio-555555?style=for-the-badge&logoColor=white)&nbsp;
+
 
 ### <h2>⚙️ Estadísticas de GitHub:</h2> 
 
